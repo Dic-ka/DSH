@@ -1,0 +1,18 @@
+{
+  "port": 7861,
+  "api_base": "https://api.deepseek.com/v1",
+  "api_key": "sk-REPLACE_ME",
+  "model": "deepseek-flash",
+  "disable_thinking": true,
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "screen_max_width": 1024,
+  "preview_max_width": 960,
+  "max_answer_tokens": 900,
+  "watch_min_gap_sec": 90,
+  "watch_diff_threshold": 0.06,
+  "history_turns": 6,
+  "persona_file": "persona.md",
+  "stt_model": "",
+  "ffmpeg": "",
+  "target_hwnd": 0
+}
