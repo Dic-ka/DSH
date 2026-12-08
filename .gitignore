@@ -1,0 +1,12 @@
+# 本机配置、模型、日志
+config.json
+persona.md
+memory.md
+diary_recent.md
+*.log
+*.jpg
+*.mp3
+__pycache__/
+.venv/
+node_modules/
+tests/
